@@ -1,18 +1,18 @@
 {
   "Infogempa": {
     "gempa": {
-      "Tanggal": "28 Nov 2026",
-      "Jam": "15:30:40 WIB",
-      "DateTime": "2026-11-28T08:30:40+00:00",
-      "Coordinates": "5.03,94.50",
-      "Lintang": "5.03 LU",
-      "Bujur": "94.50 BT",
-      "Magnitude": "4.6",
-      "Kedalaman": "11 km",
-      "Wilayah": "Pusat gempa berada di laut 125 km barat Jantho-Aceh Besar",
-      "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "II - III Banda Aceh, II - III Aceh Besar",
-      "Shakemap": "20261128153040.mmi.jpg"
+      "Tanggal": "29 Nov 2026",
+      "Jam": "04:03:26 WIB",
+      "DateTime": "2026-11-28T21:03:26+00:00",
+      "Coordinates": "2.98,126.81",
+      "Lintang": "2.98 LU",
+      "Bujur": "126.81 BT",
+      "Magnitude": "5.1",
+      "Kedalaman": "10 km",
+      "Wilayah": "114 km Tenggara MELONGUANE-SULUT",
+      "Potensi": "Tidak berpotensi tsunami",
+      "Dirasakan": "-",
+      "Shakemap": "20261129040623.mmi.jpg"
     }
   }
 }
