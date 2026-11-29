@@ -2,17 +2,17 @@
   "Infogempa": {
     "gempa": {
       "Tanggal": "29 Nov 2026",
-      "Jam": "04:03:26 WIB",
-      "DateTime": "2026-11-28T21:03:26+00:00",
-      "Coordinates": "2.98,126.81",
-      "Lintang": "2.98 LU",
-      "Bujur": "126.81 BT",
-      "Magnitude": "5.1",
+      "Jam": "08:30:49 WIB",
+      "DateTime": "2026-11-29T01:30:49+00:00",
+      "Coordinates": "3.00,126.76",
+      "Lintang": "3.00 LU",
+      "Bujur": "126.76 BT",
+      "Magnitude": "5.2",
       "Kedalaman": "10 km",
-      "Wilayah": "114 km Tenggara MELONGUANE-SULUT",
+      "Wilayah": "111 km Tenggara MELONGUANE-SULUT",
       "Potensi": "Tidak berpotensi tsunami",
       "Dirasakan": "-",
-      "Shakemap": "20261129040623.mmi.jpg"
+      "Shakemap": "20261129083332.mmi.jpg"
     }
   }
 }
