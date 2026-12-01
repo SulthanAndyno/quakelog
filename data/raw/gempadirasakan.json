@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "01 Des 2026",
+        "Jam": "05:18:01 WIB",
+        "DateTime": "2026-11-30T22:18:01+00:00",
+        "Coordinates": "-2.61,140.99",
+        "Lintang": "2.61 LS",
+        "Bujur": "140.99 BT",
+        "Magnitude": "4.1",
+        "Kedalaman": "16 km",
+        "Wilayah": "Pusat gempa berada di darat 33 timur Kota Jayapura",
+        "Dirasakan": "II - III Kota Jayapura"
+      },
+      {
         "Tanggal": "30 Nov 2026",
         "Jam": "19:28:04 WIB",
         "DateTime": "2026-11-30T12:28:04+00:00",
@@ -168,18 +180,6 @@
         "Kedalaman": "14 km",
         "Wilayah": "Pusat gempa berada di laut 34 km utara Ransiki",
         "Dirasakan": "II-III Manokwari"
-      },
-      {
-        "Tanggal": "25 Nov 2026",
-        "Jam": "20:28:30 WIB",
-        "DateTime": "2026-11-25T13:28:30+00:00",
-        "Coordinates": "-8.36,120.52",
-        "Lintang": "8.36 LS",
-        "Bujur": "120.52 BT",
-        "Magnitude": "3.5",
-        "Kedalaman": "5 km",
-        "Wilayah": "Pusat gempa berada di darat 29 km Utara Ruteng, Manggarai",
-        "Dirasakan": "II - III Kab. Manggarai"
       }
     ]
   }
