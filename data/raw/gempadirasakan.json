@@ -2,6 +2,42 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "03 Des 2026",
+        "Jam": "03:20:38 WIB",
+        "DateTime": "2026-12-02T20:20:38+00:00",
+        "Coordinates": "-2.53,140.63",
+        "Lintang": "2.53 LS",
+        "Bujur": "140.63 BT",
+        "Magnitude": "3.5",
+        "Kedalaman": "14 km",
+        "Wilayah": "Pusat gempa berada di darat 8 km barat laut Kota Jayapura",
+        "Dirasakan": "II - III Kota Jayapura, II - III Kab. Jayapura"
+      },
+      {
+        "Tanggal": "03 Des 2026",
+        "Jam": "02:44:45 WIB",
+        "DateTime": "2026-12-02T19:44:45+00:00",
+        "Coordinates": "-8.33,121.34",
+        "Lintang": "8.33 LS",
+        "Bujur": "121.34 BT",
+        "Magnitude": "4.0",
+        "Kedalaman": "7 km",
+        "Wilayah": "Pusat gempa berada di laut 39 km utara Mbay-Nagekeo",
+        "Dirasakan": "II - III Kab. Nagekeo, II Manggarai"
+      },
+      {
+        "Tanggal": "02 Des 2026",
+        "Jam": "20:17:44 WIB",
+        "DateTime": "2026-12-02T13:17:44+00:00",
+        "Coordinates": "-0.76,99.71",
+        "Lintang": "0.76 LS",
+        "Bujur": "99.71 BT",
+        "Magnitude": "5.5",
+        "Kedalaman": "55 km",
+        "Wilayah": "Pusat gempa berada di laut 50 km barat Pariaman",
+        "Dirasakan": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan"
+      },
+      {
         "Tanggal": "02 Des 2026",
         "Jam": "04:46:19 WIB",
         "DateTime": "2026-12-01T21:46:19+00:00",
@@ -144,42 +180,6 @@
         "Kedalaman": "3 km",
         "Wilayah": "Pusat gempa berada di darat 13 km barat Bener Meriah",
         "Dirasakan": "II - III Bener Meriah"
-      },
-      {
-        "Tanggal": "27 Nov 2026",
-        "Jam": "10:56:37 WIB",
-        "DateTime": "2026-11-27T03:56:37+00:00",
-        "Coordinates": "-8.55,116.04",
-        "Lintang": "8.55 LS",
-        "Bujur": "116.04 BT",
-        "Magnitude": "3.1",
-        "Kedalaman": "10 km",
-        "Wilayah": "Pusat gempa berada di laut 18 km barat laut Lombok Barat",
-        "Dirasakan": "III Kota Mataram , III Kab. Lombok Barat"
-      },
-      {
-        "Tanggal": "27 Nov 2026",
-        "Jam": "10:51:14 WIB",
-        "DateTime": "2026-11-27T03:51:14+00:00",
-        "Coordinates": "-2.49,140.66",
-        "Lintang": "2.49 LS",
-        "Bujur": "140.66 BT",
-        "Magnitude": "2.8",
-        "Kedalaman": "16 km",
-        "Wilayah": "Pusat gempa berada di darat 8 km barat laut Kota Jayapura",
-        "Dirasakan": "III Kota Jayapura"
-      },
-      {
-        "Tanggal": "27 Nov 2026",
-        "Jam": "09:39:21 WIB",
-        "DateTime": "2026-11-27T02:39:21+00:00",
-        "Coordinates": "-7.79,120.49",
-        "Lintang": "7.79 LS",
-        "Bujur": "120.49 BT",
-        "Magnitude": "4.3",
-        "Kedalaman": "21 km",
-        "Wilayah": "Pusat gempa berada dilaut 92 km utara Ruteng-Manggarai",
-        "Dirasakan": "II Manggarai"
       }
     ]
   }

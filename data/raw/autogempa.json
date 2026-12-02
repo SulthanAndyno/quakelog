@@ -1,18 +1,18 @@
 {
   "Infogempa": {
     "gempa": {
-      "Tanggal": "02 Des 2026",
-      "Jam": "04:46:19 WIB",
-      "DateTime": "2026-12-01T21:46:19+00:00",
-      "Coordinates": "-8.53,116.04",
-      "Lintang": "8.53 LS",
-      "Bujur": "116.04 BT",
-      "Magnitude": "3.2",
-      "Kedalaman": "12 km",
-      "Wilayah": "Pusat gempa berada di laut 20 km barat laut Lombok Barat",
+      "Tanggal": "03 Des 2026",
+      "Jam": "03:20:38 WIB",
+      "DateTime": "2026-12-02T20:20:38+00:00",
+      "Coordinates": "-2.53,140.63",
+      "Lintang": "2.53 LS",
+      "Bujur": "140.63 BT",
+      "Magnitude": "3.5",
+      "Kedalaman": "14 km",
+      "Wilayah": "Pusat gempa berada di darat 8 km barat laut Kota Jayapura",
       "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "III Kota Mataram , III Kab. Lombok Barat",
-      "Shakemap": "20261202044619.mmi.jpg"
+      "Dirasakan": "II - III Kota Jayapura, II - III Kab. Jayapura",
+      "Shakemap": "20261203032038.mmi.jpg"
     }
   }
 }
