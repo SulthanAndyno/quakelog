@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "05 Des 2026",
+        "Jam": "18:50:26 WIB",
+        "DateTime": "2026-12-05T11:50:26+00:00",
+        "Coordinates": "-8.07,120.67",
+        "Lintang": "8.07 LS",
+        "Bujur": "120.67 BT",
+        "Magnitude": "3.9",
+        "Kedalaman": "3 km",
+        "Wilayah": "Pusat gempa berada di laut 65 km utara Ruteng-Manggarai",
+        "Dirasakan": "II Kab. Manggarai"
+      },
+      {
         "Tanggal": "04 Des 2026",
         "Jam": "17:07:59 WIB",
         "DateTime": "2026-12-04T10:07:59+00:00",
@@ -11,7 +23,7 @@
         "Magnitude": "4.4",
         "Kedalaman": "25 km",
         "Wilayah": "Pusat gempa berada di laut 73 km barat Seluma",
-        "Dirasakan": "II - III Kota Bengkulu"
+        "Dirasakan": "II - III Kota Bengkulu, I-II Bengkulu Utara"
       },
       {
         "Tanggal": "04 Des 2026",
@@ -168,18 +180,6 @@
         "Kedalaman": "11 km",
         "Wilayah": "Pusat gempa berada di darat 16 km barat laut Lombok Barat",
         "Dirasakan": "III Kota Mataram , III Kab. Lombok Barat, III Kab. Lombok Tengah, III Kab. Lombok Utara"
-      },
-      {
-        "Tanggal": "30 Nov 2026",
-        "Jam": "08:39:06 WIB",
-        "DateTime": "2026-11-30T01:39:06+00:00",
-        "Coordinates": "-9.54,117.26",
-        "Lintang": "9.54 LS",
-        "Bujur": "117.26 BT",
-        "Magnitude": "4.3",
-        "Kedalaman": "10 km",
-        "Wilayah": "Pusat gempa berada di laut 98 km tenggara Sumbawa Barat",
-        "Dirasakan": "II - III Kab. Sumbawa Barat, II - III Kab. Sumbawa"
       }
     ]
   }
