@@ -1,18 +1,18 @@
 {
   "Infogempa": {
     "gempa": {
-      "Tanggal": "05 Des 2026",
-      "Jam": "18:50:26 WIB",
-      "DateTime": "2026-12-05T11:50:26+00:00",
-      "Coordinates": "-8.07,120.67",
-      "Lintang": "8.07 LS",
-      "Bujur": "120.67 BT",
-      "Magnitude": "3.9",
-      "Kedalaman": "3 km",
-      "Wilayah": "Pusat gempa berada di laut 65 km utara Ruteng-Manggarai",
+      "Tanggal": "06 Des 2026",
+      "Jam": "13:03:18 WIB",
+      "DateTime": "2026-12-06T06:03:18+00:00",
+      "Coordinates": "-6.25,113.07",
+      "Lintang": "6.25 LS",
+      "Bujur": "113.07 BT",
+      "Magnitude": "5.1",
+      "Kedalaman": "595 km",
+      "Wilayah": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
       "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "II Kab. Manggarai",
-      "Shakemap": "20261205185026.mmi.jpg"
+      "Dirasakan": "III Kab. Badung, II Kota Denpasar",
+      "Shakemap": "20261206130318.mmi.jpg"
     }
   }
 }

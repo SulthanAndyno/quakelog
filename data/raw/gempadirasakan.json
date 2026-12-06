@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "06 Des 2026",
+        "Jam": "13:03:18 WIB",
+        "DateTime": "2026-12-06T06:03:18+00:00",
+        "Coordinates": "-6.25,113.07",
+        "Lintang": "6.25 LS",
+        "Bujur": "113.07 BT",
+        "Magnitude": "5.1",
+        "Kedalaman": "595 km",
+        "Wilayah": "Pusat gempa berada di laut 89 km timur laut Bangkalan",
+        "Dirasakan": "III Kab. Badung, II Kota Denpasar"
+      },
+      {
         "Tanggal": "05 Des 2026",
         "Jam": "18:50:26 WIB",
         "DateTime": "2026-12-05T11:50:26+00:00",
@@ -168,18 +180,6 @@
         "Kedalaman": "4 km",
         "Wilayah": "Pusat gempa berada di darat 19 km barat laut Tanggamus",
         "Dirasakan": "II - III Tanggamus"
-      },
-      {
-        "Tanggal": "30 Nov 2026",
-        "Jam": "11:59:30 WIB",
-        "DateTime": "2026-11-30T04:59:30+00:00",
-        "Coordinates": "-8.56,116.06",
-        "Lintang": "8.56 LS",
-        "Bujur": "116.06 BT",
-        "Magnitude": "3.2",
-        "Kedalaman": "11 km",
-        "Wilayah": "Pusat gempa berada di darat 16 km barat laut Lombok Barat",
-        "Dirasakan": "III Kota Mataram , III Kab. Lombok Barat, III Kab. Lombok Tengah, III Kab. Lombok Utara"
       }
     ]
   }
