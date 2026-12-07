@@ -2,17 +2,17 @@
   "Infogempa": {
     "gempa": {
       "Tanggal": "07 Des 2026",
-      "Jam": "00:33:58 WIB",
-      "DateTime": "2026-12-06T17:33:58+00:00",
-      "Coordinates": "-10.36,122.57",
-      "Lintang": "10.36 LS",
-      "Bujur": "122.57 BT",
-      "Magnitude": "5.3",
-      "Kedalaman": "28 km",
-      "Wilayah": "74 km BaratLaut ROTENDAO-NTT",
-      "Potensi": "Tidak berpotensi tsunami",
-      "Dirasakan": "-",
-      "Shakemap": "20261207003648.mmi.jpg"
+      "Jam": "07:49:06 WIB",
+      "DateTime": "2026-12-07T00:49:06+00:00",
+      "Coordinates": "-1.05,134.64",
+      "Lintang": "1.05 LS",
+      "Bujur": "134.64 BT",
+      "Magnitude": "4.3",
+      "Kedalaman": "11 km",
+      "Wilayah": "Pusat gempa berada di laut 21 km Barat Daya PulauNumfor",
+      "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+      "Dirasakan": "II Kab. Biak Numfor",
+      "Shakemap": "20261207074906.mmi.jpg"
     }
   }
 }
