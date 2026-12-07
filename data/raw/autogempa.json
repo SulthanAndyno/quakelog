@@ -2,17 +2,17 @@
   "Infogempa": {
     "gempa": {
       "Tanggal": "07 Des 2026",
-      "Jam": "07:49:06 WIB",
-      "DateTime": "2026-12-07T00:49:06+00:00",
-      "Coordinates": "-1.05,134.64",
-      "Lintang": "1.05 LS",
-      "Bujur": "134.64 BT",
-      "Magnitude": "4.3",
-      "Kedalaman": "11 km",
-      "Wilayah": "Pusat gempa berada di laut 21 km Barat Daya PulauNumfor",
+      "Jam": "21:51:13 WIB",
+      "DateTime": "2026-12-07T14:51:13+00:00",
+      "Coordinates": "-8.22,120.61",
+      "Lintang": "8.22 LS",
+      "Bujur": "120.61 BT",
+      "Magnitude": "4.5",
+      "Kedalaman": "7 km",
+      "Wilayah": "Pusat gempa berada di laut 47 km utara Ruteng, Manggarai",
       "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "II Kab. Biak Numfor",
-      "Shakemap": "20261207074906.mmi.jpg"
+      "Dirasakan": "III Kab. Manggarai",
+      "Shakemap": "20261207215113.mmi.jpg"
     }
   }
 }
