@@ -2,6 +2,30 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "08 Des 2026",
+        "Jam": "11:06:51 WIB",
+        "DateTime": "2026-12-08T04:06:51+00:00",
+        "Coordinates": "-8.32,116.69",
+        "Lintang": "8.32 LS",
+        "Bujur": "116.69 BT",
+        "Magnitude": "3.7",
+        "Kedalaman": "11 km",
+        "Wilayah": "Pusat gempa berada di laut 27 km barat laut Pulau Panjang",
+        "Dirasakan": "III Lombok Timur"
+      },
+      {
+        "Tanggal": "08 Des 2026",
+        "Jam": "08:03:46 WIB",
+        "DateTime": "2026-12-08T01:03:46+00:00",
+        "Coordinates": "-8.26,116.69",
+        "Lintang": "8.26 LS",
+        "Bujur": "116.69 BT",
+        "Magnitude": "5.3",
+        "Kedalaman": "10 km",
+        "Wilayah": "Pusat gempa berada di laut 31 km barat laut Pulau Panjang",
+        "Dirasakan": "III Kab. Lombok Utara, III Kab. Lombok Timur, III Kota Mataram, III Kab. Lombok Barat, III Kab. Sumbawa Barat, III Kab. Sumbawa, II-III Kab. Lombok Tengah, II-III Bima"
+      },
+      {
         "Tanggal": "07 Des 2026",
         "Jam": "21:51:13 WIB",
         "DateTime": "2026-12-07T14:51:13+00:00",
@@ -156,30 +180,6 @@
         "Kedalaman": "14 km",
         "Wilayah": "Pusat gempa berada di darat 8 km barat laut Kota Jayapura",
         "Dirasakan": "II - III Kota Jayapura, II - III Kab. Jayapura"
-      },
-      {
-        "Tanggal": "03 Des 2026",
-        "Jam": "02:44:45 WIB",
-        "DateTime": "2026-12-02T19:44:45+00:00",
-        "Coordinates": "-8.33,121.34",
-        "Lintang": "8.33 LS",
-        "Bujur": "121.34 BT",
-        "Magnitude": "4.0",
-        "Kedalaman": "7 km",
-        "Wilayah": "Pusat gempa berada di laut 39 km utara Mbay-Nagekeo",
-        "Dirasakan": "II - III Kab. Nagekeo, II Manggarai"
-      },
-      {
-        "Tanggal": "02 Des 2026",
-        "Jam": "20:17:44 WIB",
-        "DateTime": "2026-12-02T13:17:44+00:00",
-        "Coordinates": "-0.76,99.71",
-        "Lintang": "0.76 LS",
-        "Bujur": "99.71 BT",
-        "Magnitude": "5.5",
-        "Kedalaman": "55 km",
-        "Wilayah": "Pusat gempa berada di laut 50 km barat Pariaman",
-        "Dirasakan": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan"
       }
     ]
   }

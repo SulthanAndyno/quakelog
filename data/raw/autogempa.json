@@ -1,18 +1,18 @@
 {
   "Infogempa": {
     "gempa": {
-      "Tanggal": "07 Des 2026",
-      "Jam": "21:51:13 WIB",
-      "DateTime": "2026-12-07T14:51:13+00:00",
-      "Coordinates": "-8.22,120.61",
-      "Lintang": "8.22 LS",
-      "Bujur": "120.61 BT",
-      "Magnitude": "4.5",
-      "Kedalaman": "7 km",
-      "Wilayah": "Pusat gempa berada di laut 47 km utara Ruteng, Manggarai",
+      "Tanggal": "08 Des 2026",
+      "Jam": "11:06:51 WIB",
+      "DateTime": "2026-12-08T04:06:51+00:00",
+      "Coordinates": "-8.32,116.69",
+      "Lintang": "8.32 LS",
+      "Bujur": "116.69 BT",
+      "Magnitude": "3.7",
+      "Kedalaman": "11 km",
+      "Wilayah": "Pusat gempa berada di laut 27 km barat laut Pulau Panjang",
       "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "III Kab. Manggarai",
-      "Shakemap": "20261207215113.mmi.jpg"
+      "Dirasakan": "III Lombok Timur",
+      "Shakemap": "20261208110651.mmi.jpg"
     }
   }
 }
