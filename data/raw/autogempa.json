@@ -2,17 +2,17 @@
   "Infogempa": {
     "gempa": {
       "Tanggal": "08 Des 2026",
-      "Jam": "11:06:51 WIB",
-      "DateTime": "2026-12-08T04:06:51+00:00",
-      "Coordinates": "-8.32,116.69",
-      "Lintang": "8.32 LS",
-      "Bujur": "116.69 BT",
-      "Magnitude": "3.7",
-      "Kedalaman": "11 km",
-      "Wilayah": "Pusat gempa berada di laut 27 km barat laut Pulau Panjang",
-      "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "III Lombok Timur",
-      "Shakemap": "20261208110651.mmi.jpg"
+      "Jam": "12:56:01 WIB",
+      "DateTime": "2026-12-08T05:56:01+00:00",
+      "Coordinates": "-7.62,128.15",
+      "Lintang": "7.62 LS",
+      "Bujur": "128.15 BT",
+      "Magnitude": "5.4",
+      "Kedalaman": "150 km",
+      "Wilayah": "71 km TimurLaut MALUKUBRTDAYA",
+      "Potensi": "Tidak berpotensi tsunami",
+      "Dirasakan": "-",
+      "Shakemap": "20261208125837.mmi.jpg"
     }
   }
 }
