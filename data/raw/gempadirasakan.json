@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "09 Des 2026",
+        "Jam": "19:03:12 WIB",
+        "DateTime": "2026-12-09T12:03:12+00:00",
+        "Coordinates": "-6.20,104.83",
+        "Lintang": "6.20 LS",
+        "Bujur": "104.83 BT",
+        "Magnitude": "4.6",
+        "Kedalaman": "8 km",
+        "Wilayah": "Pusat gempa berada di laut 82 km Selatan Tanggamus",
+        "Dirasakan": "II Bandar Lampung, II Pesawaran"
+      },
+      {
         "Tanggal": "08 Des 2026",
         "Jam": "23:27:39 WIB",
         "DateTime": "2026-12-08T16:27:39+00:00",
@@ -168,18 +180,6 @@
         "Kedalaman": "20 km",
         "Wilayah": "Pusat gempa berada di laut 66 km selatan Kuta Selatan",
         "Dirasakan": "II Kuta, II Denpasar"
-      },
-      {
-        "Tanggal": "03 Des 2026",
-        "Jam": "18:32:10 WIB",
-        "DateTime": "2026-12-03T11:32:10+00:00",
-        "Coordinates": "-8.37,121.40",
-        "Lintang": "8.37 LS",
-        "Bujur": "121.40 BT",
-        "Magnitude": "5.5",
-        "Kedalaman": "10 km",
-        "Wilayah": "Pusat gempa berada di laut 35 km Timur Laut Nagekeo",
-        "Dirasakan": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai"
       }
     ]
   }

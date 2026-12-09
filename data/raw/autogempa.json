@@ -1,18 +1,18 @@
 {
   "Infogempa": {
     "gempa": {
-      "Tanggal": "08 Des 2026",
-      "Jam": "23:27:39 WIB",
-      "DateTime": "2026-12-08T16:27:39+00:00",
-      "Coordinates": "-8.55,116.04",
-      "Lintang": "8.55 LS",
-      "Bujur": "116.04 BT",
-      "Magnitude": "2.6",
-      "Kedalaman": "14 km",
-      "Wilayah": "Pusat gempa berada di laut 18 km Barat Laut Lombok Barat",
+      "Tanggal": "09 Des 2026",
+      "Jam": "19:03:12 WIB",
+      "DateTime": "2026-12-09T12:03:12+00:00",
+      "Coordinates": "-6.20,104.83",
+      "Lintang": "6.20 LS",
+      "Bujur": "104.83 BT",
+      "Magnitude": "4.6",
+      "Kedalaman": "8 km",
+      "Wilayah": "Pusat gempa berada di laut 82 km Selatan Tanggamus",
       "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "II Mataram, II Kab. Lombok Tengah",
-      "Shakemap": "20261208232739.mmi.jpg"
+      "Dirasakan": "II Bandar Lampung, II Pesawaran",
+      "Shakemap": "20261209190312.mmi.jpg"
     }
   }
 }
