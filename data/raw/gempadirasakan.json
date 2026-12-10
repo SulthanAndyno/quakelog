@@ -3,6 +3,42 @@
     "gempa": [
       {
         "Tanggal": "10 Des 2026",
+        "Jam": "18:55:11 WIB",
+        "DateTime": "2026-12-10T11:55:11+00:00",
+        "Coordinates": "-5.35,104.65",
+        "Lintang": "5.35 LS",
+        "Bujur": "104.65 BT",
+        "Magnitude": "3.5",
+        "Kedalaman": "2 km",
+        "Wilayah": "Pusat gempa berada di darat 15 km Utara Tanggamus",
+        "Dirasakan": "III Tanggamus"
+      },
+      {
+        "Tanggal": "10 Des 2026",
+        "Jam": "17:53:29 WIB",
+        "DateTime": "2026-12-10T10:53:29+00:00",
+        "Coordinates": "-8.54,116.04",
+        "Lintang": "8.54 LS",
+        "Bujur": "116.04 BT",
+        "Magnitude": "3.6",
+        "Kedalaman": "7 km",
+        "Wilayah": "Pusat gempa berada di laut 19 km barat laut Lombok Barat",
+        "Dirasakan": "III Kota Mataram , III Kab. Lombok Barat, II Kab. Lombok Tengah"
+      },
+      {
+        "Tanggal": "10 Des 2026",
+        "Jam": "15:17:47 WIB",
+        "DateTime": "2026-12-10T08:17:47+00:00",
+        "Coordinates": "-5.34,104.63",
+        "Lintang": "5.34 LS",
+        "Bujur": "104.63 BT",
+        "Magnitude": "3.3",
+        "Kedalaman": "5 km",
+        "Wilayah": "Pusat gempa berada di darat 16 km utara Tanggamus",
+        "Dirasakan": "II Tanggamus"
+      },
+      {
+        "Tanggal": "10 Des 2026",
         "Jam": "09:56:47 WIB",
         "DateTime": "2026-12-10T02:56:47+00:00",
         "Coordinates": "5.30,95.69",
@@ -144,42 +180,6 @@
         "Kedalaman": "3 km",
         "Wilayah": "Pusat gempa berada di laut 65 km utara Ruteng-Manggarai",
         "Dirasakan": "II Kab. Manggarai"
-      },
-      {
-        "Tanggal": "04 Des 2026",
-        "Jam": "17:07:59 WIB",
-        "DateTime": "2026-12-04T10:07:59+00:00",
-        "Coordinates": "-4.32,101.96",
-        "Lintang": "4.32 LS",
-        "Bujur": "101.96 BT",
-        "Magnitude": "4.4",
-        "Kedalaman": "25 km",
-        "Wilayah": "Pusat gempa berada di laut 73 km barat Seluma",
-        "Dirasakan": "II - III Kota Bengkulu, I-II Bengkulu Utara"
-      },
-      {
-        "Tanggal": "04 Des 2026",
-        "Jam": "17:00:59 WIB",
-        "DateTime": "2026-12-04T10:00:59+00:00",
-        "Coordinates": "-8.17,120.49",
-        "Lintang": "8.17 LS",
-        "Bujur": "120.49 BT",
-        "Magnitude": "4.1",
-        "Kedalaman": "5 km",
-        "Wilayah": "Pusat gempa berada di laut 49 km utara Ruteng, Manggarai",
-        "Dirasakan": "II-III Kab. Manggarai"
-      },
-      {
-        "Tanggal": "04 Des 2026",
-        "Jam": "09:18:12 WIB",
-        "DateTime": "2026-12-04T02:18:12+00:00",
-        "Coordinates": "-8.52,116.06",
-        "Lintang": "8.52 LS",
-        "Bujur": "116.06 BT",
-        "Magnitude": "3.0",
-        "Kedalaman": "14 km",
-        "Wilayah": "Pusat gempa berada di laut 20 km barat laut Lombok Barat",
-        "Dirasakan": "III Mataram, II - III Kab. Lombok Barat"
       }
     ]
   }
