@@ -1,18 +1,18 @@
 {
   "Infogempa": {
     "gempa": {
-      "Tanggal": "09 Des 2026",
-      "Jam": "19:03:12 WIB",
-      "DateTime": "2026-12-09T12:03:12+00:00",
-      "Coordinates": "-6.20,104.83",
-      "Lintang": "6.20 LS",
-      "Bujur": "104.83 BT",
+      "Tanggal": "10 Des 2026",
+      "Jam": "09:56:47 WIB",
+      "DateTime": "2026-12-10T02:56:47+00:00",
+      "Coordinates": "5.30,95.69",
+      "Lintang": "5.30 LU",
+      "Bujur": "95.69 BT",
       "Magnitude": "4.6",
-      "Kedalaman": "8 km",
-      "Wilayah": "Pusat gempa berada di laut 82 km Selatan Tanggamus",
+      "Kedalaman": "12 km",
+      "Wilayah": "Pusat gempa berada di darat 11 km timur laut Jantho, Aceh Besar",
       "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "II Bandar Lampung, II Pesawaran",
-      "Shakemap": "20261209190312.mmi.jpg"
+      "Dirasakan": "IV Banda Aceh, IV Aceh Besar, III Aceh Jaya, III Sigli, III Pidie Jaya",
+      "Shakemap": "20261210095647.mmi.jpg"
     }
   }
 }
