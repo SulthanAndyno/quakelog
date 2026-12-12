@@ -2,17 +2,17 @@
   "Infogempa": {
     "gempa": {
       "Tanggal": "12 Des 2026",
-      "Jam": "09:05:55 WIB",
-      "DateTime": "2026-12-12T02:05:55+00:00",
-      "Coordinates": "-8.18,118.47",
-      "Lintang": "8.18 LS",
-      "Bujur": "118.47 BT",
-      "Magnitude": "3.8",
+      "Jam": "18:20:37 WIB",
+      "DateTime": "2026-12-12T11:20:37+00:00",
+      "Coordinates": "3.00,126.81",
+      "Lintang": "3.00 LU",
+      "Bujur": "126.81 BT",
+      "Magnitude": "5.4",
       "Kedalaman": "10 km",
-      "Wilayah": "Pusat gempa berada di laut 39 km utara Dompu",
-      "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "III Bima",
-      "Shakemap": "20261212090555.mmi.jpg"
+      "Wilayah": "111 km Tenggara MELONGUANE-SULUT",
+      "Potensi": "Tidak berpotensi tsunami",
+      "Dirasakan": "",
+      "Shakemap": "20261212182316.mmi.jpg"
     }
   }
 }
