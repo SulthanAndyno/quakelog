@@ -2,6 +2,42 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "16 Des 2026",
+        "Jam": "07:47:27 WIB",
+        "DateTime": "2026-12-16T00:47:27+00:00",
+        "Coordinates": "-8.33,120.39",
+        "Lintang": "8.33 LS",
+        "Bujur": "120.39 BT",
+        "Magnitude": "3.8",
+        "Kedalaman": "9 km",
+        "Wilayah": "Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT",
+        "Dirasakan": "III Kab. Manggarai"
+      },
+      {
+        "Tanggal": "15 Des 2026",
+        "Jam": "18:51:58 WIB",
+        "DateTime": "2026-12-15T11:51:58+00:00",
+        "Coordinates": "-0.95,120.34",
+        "Lintang": "0.95 LS",
+        "Bujur": "120.34 BT",
+        "Magnitude": "3.0",
+        "Kedalaman": "5 km",
+        "Wilayah": "Pusat gempa berada di laut 68 km Barat Laut Poso",
+        "Dirasakan": "II-III Parigi"
+      },
+      {
+        "Tanggal": "15 Des 2026",
+        "Jam": "18:17:09 WIB",
+        "DateTime": "2026-12-15T11:17:09+00:00",
+        "Coordinates": "-0.96,120.33",
+        "Lintang": "0.96 LS",
+        "Bujur": "120.33 BT",
+        "Magnitude": "3.2",
+        "Kedalaman": "11 km",
+        "Wilayah": "Pusat gempa berada di darat 67 km barat laut Poso",
+        "Dirasakan": "II-III Parigi"
+      },
+      {
         "Tanggal": "12 Des 2026",
         "Jam": "09:05:55 WIB",
         "DateTime": "2026-12-12T02:05:55+00:00",
@@ -144,42 +180,6 @@
         "Kedalaman": "10 km",
         "Wilayah": "Pusat gempa berada di laut 31 km barat laut Pulau Panjang",
         "Dirasakan": "III Kab. Lombok Utara, III Kab. Lombok Timur, III Kota Mataram, III Kab. Lombok Barat, III Kab. Sumbawa Barat, III Kab. Sumbawa, II-III Kab. Lombok Tengah, II-III Bima"
-      },
-      {
-        "Tanggal": "07 Des 2026",
-        "Jam": "21:51:13 WIB",
-        "DateTime": "2026-12-07T14:51:13+00:00",
-        "Coordinates": "-8.22,120.61",
-        "Lintang": "8.22 LS",
-        "Bujur": "120.61 BT",
-        "Magnitude": "4.5",
-        "Kedalaman": "7 km",
-        "Wilayah": "Pusat gempa berada di laut 47 km utara Ruteng, Manggarai",
-        "Dirasakan": "III Kab. Manggarai"
-      },
-      {
-        "Tanggal": "07 Des 2026",
-        "Jam": "14:10:25 WIB",
-        "DateTime": "2026-12-07T07:10:25+00:00",
-        "Coordinates": "-0.16,123.12",
-        "Lintang": "0.16 LS",
-        "Bujur": "123.12 BT",
-        "Magnitude": "4.7",
-        "Kedalaman": "95 km",
-        "Wilayah": "Pusat gempa berada di 77 km Selatan Bone Bolango",
-        "Dirasakan": "II Kota Gorontalo, II Bone Bolango"
-      },
-      {
-        "Tanggal": "07 Des 2026",
-        "Jam": "07:49:06 WIB",
-        "DateTime": "2026-12-07T00:49:06+00:00",
-        "Coordinates": "-1.05,134.64",
-        "Lintang": "1.05 LS",
-        "Bujur": "134.64 BT",
-        "Magnitude": "4.3",
-        "Kedalaman": "11 km",
-        "Wilayah": "Pusat gempa berada di laut 21 km Barat Daya PulauNumfor",
-        "Dirasakan": "II Kab. Biak Numfor"
       }
     ]
   }

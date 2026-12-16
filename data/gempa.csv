@@ -179,3 +179,6 @@ event_id,datetime_utc,latitude,longitude,magnitude,depth_km,wilayah,potensi,dira
 20261212T020555_-8.18_118.47,2026-12-12T02:05:55Z,-8.18,118.47,3.8,10,Pusat gempa berada di laut 39 km utara Dompu,Gempa ini dirasakan untuk diteruskan pada masyarakat,III Bima,20261212090555.mmi.jpg,autogempa;gempadirasakan,2026-12-12T03:44:28Z
 20261212T092748_5.42_125.70,2026-12-12T09:27:48Z,5.42,125.70,5.5,178,169 km BaratLaut PULAUKARATUNG-SULUT,Tidak berpotensi tsunami,,,gempaterkini,2026-12-12T18:57:54Z
 20261212T112037_3.00_126.81,2026-12-12T11:20:37Z,3.00,126.81,5.4,10,111 km Tenggara MELONGUANE-SULUT,Tidak berpotensi tsunami,,20261212182316.mmi.jpg,autogempa;gempaterkini,2026-12-12T18:57:54Z
+20261215T111709_-0.96_120.33,2026-12-15T11:17:09Z,-0.96,120.33,3.2,11,Pusat gempa berada di darat 67 km barat laut Poso,,II-III Parigi,,gempadirasakan,2026-12-16T03:41:34Z
+20261215T115158_-0.95_120.34,2026-12-15T11:51:58Z,-0.95,120.34,3.0,5,Pusat gempa berada di laut 68 km Barat Laut Poso,,II-III Parigi,,gempadirasakan,2026-12-16T03:41:34Z
+20261216T004727_-8.33_120.39,2026-12-16T00:47:27Z,-8.33,120.39,3.8,9,Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT,Gempa ini dirasakan untuk diteruskan pada masyarakat,III Kab. Manggarai,20261216074727.mmi.jpg,autogempa;gempadirasakan,2026-12-16T03:41:34Z
