@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "19 Des 2026",
+        "Jam": "13:03:03 WIB",
+        "DateTime": "2026-12-19T06:03:03+00:00",
+        "Coordinates": "-4.92,130.44",
+        "Lintang": "4.92 LS",
+        "Bujur": "130.44 BT",
+        "Magnitude": "5.9",
+        "Kedalaman": "15 km",
+        "Wilayah": "Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur",
+        "Dirasakan": "II-III Banda"
+      },
+      {
         "Tanggal": "18 Des 2026",
         "Jam": "18:39:42 WIB",
         "DateTime": "2026-12-18T11:39:42+00:00",
@@ -168,18 +180,6 @@
         "Kedalaman": "10 km",
         "Wilayah": "Pusat gempa berada di laut 87 km tenggara Pacitan",
         "Dirasakan": "III Malang, II-III Pacitan, II-III Trenggalek, II Bantul, II Kulonprogo, II Nganjuk, II Ponorogo, II Tulungagung"
-      },
-      {
-        "Tanggal": "09 Des 2026",
-        "Jam": "19:03:12 WIB",
-        "DateTime": "2026-12-09T12:03:12+00:00",
-        "Coordinates": "-6.20,104.83",
-        "Lintang": "6.20 LS",
-        "Bujur": "104.83 BT",
-        "Magnitude": "4.6",
-        "Kedalaman": "8 km",
-        "Wilayah": "Pusat gempa berada di laut 82 km Selatan Tanggamus",
-        "Dirasakan": "II Bandar Lampung, II Pesawaran"
       }
     ]
   }
