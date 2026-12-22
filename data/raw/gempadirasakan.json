@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "23 Des 2026",
+        "Jam": "05:52:10 WIB",
+        "DateTime": "2026-12-22T22:52:10+00:00",
+        "Coordinates": "-6.83,107.09",
+        "Lintang": "6.83 LS",
+        "Bujur": "107.09 BT",
+        "Magnitude": "3.0",
+        "Kedalaman": "9 km",
+        "Wilayah": "Pusat gempa berada di darat 5 km Barat Daya Kab. Cianjur",
+        "Dirasakan": "II - III Warungkondang, II Cilaku, II Cipanas, III Cianjur"
+      },
+      {
         "Tanggal": "22 Des 2026",
         "Jam": "16:30:16 WIB",
         "DateTime": "2026-12-22T09:30:16+00:00",
@@ -168,18 +180,6 @@
         "Kedalaman": "3 km",
         "Wilayah": "Pusat gempa berada di darat 7 km barat Bener Meriah",
         "Dirasakan": "III-IV Bener Meriah, III-IV Aceh Tengah"
-      },
-      {
-        "Tanggal": "10 Des 2026",
-        "Jam": "18:55:11 WIB",
-        "DateTime": "2026-12-10T11:55:11+00:00",
-        "Coordinates": "-5.35,104.65",
-        "Lintang": "5.35 LS",
-        "Bujur": "104.65 BT",
-        "Magnitude": "3.5",
-        "Kedalaman": "2 km",
-        "Wilayah": "Pusat gempa berada di darat 15 km Utara Tanggamus",
-        "Dirasakan": "III Tanggamus"
       }
     ]
   }
