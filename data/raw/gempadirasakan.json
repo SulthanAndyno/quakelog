@@ -3,6 +3,30 @@
     "gempa": [
       {
         "Tanggal": "22 Des 2026",
+        "Jam": "16:30:16 WIB",
+        "DateTime": "2026-12-22T09:30:16+00:00",
+        "Coordinates": "-6.18,104.31",
+        "Lintang": "6.18 LS",
+        "Bujur": "104.31 BT",
+        "Magnitude": "5.1",
+        "Kedalaman": "18 km",
+        "Wilayah": "Pusat gempa berada di laut 87 km Barat Daya Tanggamus",
+        "Dirasakan": "III Bengkunat, III Pematang Sawah, III Lemong, II - III Liwa, II Semaka"
+      },
+      {
+        "Tanggal": "22 Des 2026",
+        "Jam": "16:11:55 WIB",
+        "DateTime": "2026-12-22T09:11:55+00:00",
+        "Coordinates": "-8.04,107.90",
+        "Lintang": "8.04 LS",
+        "Bujur": "107.90 BT",
+        "Magnitude": "4.2",
+        "Kedalaman": "20 km",
+        "Wilayah": "Pusat gempa berada di laut 75 km arah Barat Daya Kab. Pangandaran",
+        "Dirasakan": "III Pamarican, III Batu Hiu, II-III Cimerak, II - III Cijulang, II Pangandaran, II Cibereum, II Ciwidey, II Cikadu, II Caringin, II Cikajang, II Cianjur, II Tarogong Selatan, II Mekar Wangi, II Pameungpeuk"
+      },
+      {
+        "Tanggal": "22 Des 2026",
         "Jam": "09:21:26 WIB",
         "DateTime": "2026-12-22T02:21:26+00:00",
         "Coordinates": "-2.08,120.68",
@@ -156,30 +180,6 @@
         "Kedalaman": "2 km",
         "Wilayah": "Pusat gempa berada di darat 15 km Utara Tanggamus",
         "Dirasakan": "III Tanggamus"
-      },
-      {
-        "Tanggal": "10 Des 2026",
-        "Jam": "17:53:29 WIB",
-        "DateTime": "2026-12-10T10:53:29+00:00",
-        "Coordinates": "-8.54,116.04",
-        "Lintang": "8.54 LS",
-        "Bujur": "116.04 BT",
-        "Magnitude": "3.6",
-        "Kedalaman": "7 km",
-        "Wilayah": "Pusat gempa berada di laut 19 km barat laut Lombok Barat",
-        "Dirasakan": "III Kota Mataram , III Kab. Lombok Barat, II Kab. Lombok Tengah"
-      },
-      {
-        "Tanggal": "10 Des 2026",
-        "Jam": "15:17:47 WIB",
-        "DateTime": "2026-12-10T08:17:47+00:00",
-        "Coordinates": "-5.34,104.63",
-        "Lintang": "5.34 LS",
-        "Bujur": "104.63 BT",
-        "Magnitude": "3.3",
-        "Kedalaman": "5 km",
-        "Wilayah": "Pusat gempa berada di darat 16 km utara Tanggamus",
-        "Dirasakan": "II Tanggamus"
       }
     ]
   }

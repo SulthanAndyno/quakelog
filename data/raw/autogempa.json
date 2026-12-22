@@ -2,17 +2,17 @@
   "Infogempa": {
     "gempa": {
       "Tanggal": "22 Des 2026",
-      "Jam": "09:21:26 WIB",
-      "DateTime": "2026-12-22T02:21:26+00:00",
-      "Coordinates": "-2.08,120.68",
-      "Lintang": "2.08 LS",
-      "Bujur": "120.68 BT",
-      "Magnitude": "3.7",
-      "Kedalaman": "4 km",
-      "Wilayah": "Pusat gempa berada di darat 64 km Timur Laut Luwu utara",
+      "Jam": "16:30:16 WIB",
+      "DateTime": "2026-12-22T09:30:16+00:00",
+      "Coordinates": "-6.18,104.31",
+      "Lintang": "6.18 LS",
+      "Bujur": "104.31 BT",
+      "Magnitude": "5.1",
+      "Kedalaman": "18 km",
+      "Wilayah": "Pusat gempa berada di laut 87 km Barat Daya Tanggamus",
       "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "II - III Poso",
-      "Shakemap": "20261222092126.mmi.jpg"
+      "Dirasakan": "III Bengkunat, III Pematang Sawah, III Lemong, II - III Liwa, II Semaka",
+      "Shakemap": "20261222163016.mmi.jpg"
     }
   }
 }
