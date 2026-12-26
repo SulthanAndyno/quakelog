@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "26 Des 2026",
+        "Jam": "04:52:21 WIB",
+        "DateTime": "2026-12-25T21:52:21+00:00",
+        "Coordinates": "0.97,119.82",
+        "Lintang": "0.97 LU",
+        "Bujur": "119.82 BT",
+        "Magnitude": "5.9",
+        "Kedalaman": "10 km",
+        "Wilayah": "Pusat gempa berada di laut 104 km Barat Laut Toli-Toli",
+        "Dirasakan": "IV Toli-Toli, IV Dampelas"
+      },
+      {
         "Tanggal": "24 Des 2026",
         "Jam": "21:22:38 WIB",
         "DateTime": "2026-12-24T14:22:38+00:00",
@@ -167,18 +179,6 @@
         "Magnitude": "3.0",
         "Kedalaman": "5 km",
         "Wilayah": "Pusat gempa berada di laut 68 km Barat Laut Poso",
-        "Dirasakan": "II-III Parigi"
-      },
-      {
-        "Tanggal": "15 Des 2026",
-        "Jam": "18:17:09 WIB",
-        "DateTime": "2026-12-15T11:17:09+00:00",
-        "Coordinates": "-0.96,120.33",
-        "Lintang": "0.96 LS",
-        "Bujur": "120.33 BT",
-        "Magnitude": "3.2",
-        "Kedalaman": "11 km",
-        "Wilayah": "Pusat gempa berada di darat 67 km barat laut Poso",
         "Dirasakan": "II-III Parigi"
       }
     ]
