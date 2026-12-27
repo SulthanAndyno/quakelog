@@ -199,3 +199,4 @@ event_id,datetime_utc,latitude,longitude,magnitude,depth_km,wilayah,potensi,dira
 20261226T210833_-7.19_123.47,2026-12-26T21:08:33Z,-7.19,123.47,5.6,679,136 km TimurLaut LARANTUKA-NTT,Tidak berpotensi tsunami,,20261227041131.mmi.jpg,autogempa;gempaterkini,2026-12-26T22:47:44Z
 20261227T023033_5.17_126.48,2026-12-27T02:30:33Z,5.17,126.48,5.4,10,80 km BaratLaut PULAUKARATUNG-SULUT,Tidak berpotensi tsunami,,,gempaterkini,2026-12-27T08:44:41Z
 20261227T040309_-3.12_127.17,2026-12-27T04:03:09Z,-3.12,127.17,5.2,10,Pusat gempa berada di laut 17 km Timur Laut Buru,Tidak berpotensi tsunami,IV Namlea,20261227110309.mmi.jpg,autogempa;gempadirasakan;gempaterkini,2026-12-27T08:44:41Z
+20261227T110535_-9.69_114.80,2026-12-27T11:05:35Z,-9.69,114.80,4.4,10,Pusat gempa berada di laut 110 km Barat Daya Kuta Selatan,Gempa ini dirasakan untuk diteruskan pada masyarakat,II Kuta Selatan,20261227180535.mmi.jpg,autogempa;gempadirasakan,2026-12-27T15:40:52Z
