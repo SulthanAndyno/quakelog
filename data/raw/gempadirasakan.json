@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "28 Des 2026",
+        "Jam": "03:48:32 WIB",
+        "DateTime": "2026-12-27T20:48:32+00:00",
+        "Coordinates": "-6.72,107.37",
+        "Lintang": "6.72 LS",
+        "Bujur": "107.37 BT",
+        "Magnitude": "3.2",
+        "Kedalaman": "5 km",
+        "Wilayah": "Pusat gempa berada di darat 20 km barat daya Kab. Purwakarta",
+        "Dirasakan": "II - III Plered, II - III Darangdan, II - III Cipeundeuy, II - III Tegalwaru"
+      },
+      {
         "Tanggal": "27 Des 2026",
         "Jam": "18:05:35 WIB",
         "DateTime": "2026-12-27T11:05:35+00:00",
@@ -168,18 +180,6 @@
         "Kedalaman": "5 km",
         "Wilayah": "Pusat gempa berada di darat 7 km timur Padang Panjang",
         "Dirasakan": "II - III Padang Panjang, II - III Tanah Datar"
-      },
-      {
-        "Tanggal": "17 Des 2026",
-        "Jam": "09:48:19 WIB",
-        "DateTime": "2026-12-17T02:48:19+00:00",
-        "Coordinates": "-4.07,121.81",
-        "Lintang": "4.07 LS",
-        "Bujur": "121.81 BT",
-        "Magnitude": "2.8",
-        "Kedalaman": "10 km",
-        "Wilayah": "Pusat gempa berada di darat 9 km Barat Daya Kolaka Timur",
-        "Dirasakan": "II - III Kolaka Timur"
       }
     ]
   }
