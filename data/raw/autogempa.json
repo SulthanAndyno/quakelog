@@ -2,17 +2,17 @@
   "Infogempa": {
     "gempa": {
       "Tanggal": "27 Des 2026",
-      "Jam": "04:08:33 WIB",
-      "DateTime": "2026-12-26T21:08:33+00:00",
-      "Coordinates": "-7.19,123.47",
-      "Lintang": "7.19 LS",
-      "Bujur": "123.47 BT",
-      "Magnitude": "5.6",
-      "Kedalaman": "679 km",
-      "Wilayah": "136 km TimurLaut LARANTUKA-NTT",
-      "Potensi": "Tidak berpotensi tsunami",
-      "Dirasakan": "",
-      "Shakemap": "20261227041131.mmi.jpg"
+      "Jam": "11:03:09 WIB",
+      "DateTime": "2026-12-27T04:03:09+00:00",
+      "Coordinates": "-3.12,127.17",
+      "Lintang": "3.12 LS",
+      "Bujur": "127.17 BT",
+      "Magnitude": "5.2",
+      "Kedalaman": "10 km",
+      "Wilayah": "Pusat gempa berada di laut 17 km Timur Laut Buru",
+      "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
+      "Dirasakan": "IV Namlea",
+      "Shakemap": "20261227110309.mmi.jpg"
     }
   }
 }

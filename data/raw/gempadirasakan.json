@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "27 Des 2026",
+        "Jam": "11:03:09 WIB",
+        "DateTime": "2026-12-27T04:03:09+00:00",
+        "Coordinates": "-3.12,127.17",
+        "Lintang": "3.12 LS",
+        "Bujur": "127.17 BT",
+        "Magnitude": "5.2",
+        "Kedalaman": "10 km",
+        "Wilayah": "Pusat gempa berada di laut 17 km Timur Laut Buru",
+        "Dirasakan": "IV Namlea"
+      },
+      {
         "Tanggal": "26 Des 2026",
         "Jam": "04:52:21 WIB",
         "DateTime": "2026-12-25T21:52:21+00:00",
@@ -168,18 +180,6 @@
         "Kedalaman": "9 km",
         "Wilayah": "Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT",
         "Dirasakan": "III Kab. Manggarai"
-      },
-      {
-        "Tanggal": "15 Des 2026",
-        "Jam": "18:51:58 WIB",
-        "DateTime": "2026-12-15T11:51:58+00:00",
-        "Coordinates": "-0.95,120.34",
-        "Lintang": "0.95 LS",
-        "Bujur": "120.34 BT",
-        "Magnitude": "3.0",
-        "Kedalaman": "5 km",
-        "Wilayah": "Pusat gempa berada di laut 68 km Barat Laut Poso",
-        "Dirasakan": "II-III Parigi"
       }
     ]
   }
