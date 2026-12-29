@@ -3,6 +3,18 @@
     "gempa": [
       {
         "Tanggal": "29 Des 2026",
+        "Jam": "23:36:38 WIB",
+        "DateTime": "2026-12-29T16:36:38+00:00",
+        "Coordinates": "-8.04,107.85",
+        "Lintang": "8.04 LS",
+        "Bujur": "107.85 BT",
+        "Magnitude": "4.5",
+        "Kedalaman": "22 km",
+        "Wilayah": "Pusat gempa berada di laut 80 km barat daya Kab. Pangandaran",
+        "Dirasakan": "III Pangandaran"
+      },
+      {
+        "Tanggal": "29 Des 2026",
         "Jam": "12:08:13 WIB",
         "DateTime": "2026-12-29T05:08:13+00:00",
         "Coordinates": "0.91,117.96",
@@ -168,18 +180,6 @@
         "Kedalaman": "15 km",
         "Wilayah": "Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur",
         "Dirasakan": "II-III Banda"
-      },
-      {
-        "Tanggal": "18 Des 2026",
-        "Jam": "18:39:42 WIB",
-        "DateTime": "2026-12-18T11:39:42+00:00",
-        "Coordinates": "-8.05,110.41",
-        "Lintang": "8.05 LS",
-        "Bujur": "110.41 BT",
-        "Magnitude": "3.1",
-        "Kedalaman": "11 km",
-        "Wilayah": "Pusat gempa berada di darat 18 km selatan Bantul",
-        "Dirasakan": "II Pacitan"
       }
     ]
   }
