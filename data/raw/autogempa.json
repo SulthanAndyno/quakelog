@@ -2,17 +2,17 @@
   "Infogempa": {
     "gempa": {
       "Tanggal": "29 Des 2026",
-      "Jam": "01:45:30 WIB",
-      "DateTime": "2026-12-28T18:45:30+00:00",
-      "Coordinates": "0.57,126.82",
-      "Lintang": "0.57 LU",
-      "Bujur": "126.82 BT",
-      "Magnitude": "4.7",
-      "Kedalaman": "14 km",
-      "Wilayah": "Pusat gempa berada di laut 65 km barat Ternate",
+      "Jam": "12:08:13 WIB",
+      "DateTime": "2026-12-29T05:08:13+00:00",
+      "Coordinates": "0.91,117.96",
+      "Lintang": "0.91 LU",
+      "Bujur": "117.96 BT",
+      "Magnitude": "3.4",
+      "Kedalaman": "11 km",
+      "Wilayah": "Pusat gempa berada di darat 102 km Timur Laut Bontang",
       "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "III Ternate, III Tidore",
-      "Shakemap": "20261229014530.mmi.jpg"
+      "Dirasakan": "II - III Sangkulirang, Kutai Timur",
+      "Shakemap": "20261229120813.mmi.jpg"
     }
   }
 }
