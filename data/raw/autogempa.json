@@ -1,18 +1,18 @@
 {
   "Infogempa": {
     "gempa": {
-      "Tanggal": "29 Des 2026",
-      "Jam": "23:36:38 WIB",
-      "DateTime": "2026-12-29T16:36:38+00:00",
-      "Coordinates": "-8.04,107.85",
-      "Lintang": "8.04 LS",
-      "Bujur": "107.85 BT",
-      "Magnitude": "4.5",
-      "Kedalaman": "22 km",
-      "Wilayah": "Pusat gempa berada di laut 80 km barat daya Kab. Pangandaran",
+      "Tanggal": "30 Des 2026",
+      "Jam": "13:05:47 WIB",
+      "DateTime": "2026-12-30T06:05:47+00:00",
+      "Coordinates": "-7.63,114.10",
+      "Lintang": "7.63 LS",
+      "Bujur": "114.10 BT",
+      "Magnitude": "4.6",
+      "Kedalaman": "20 km",
+      "Wilayah": "Pusat gempa berada di laut 15 km timur laut Situbondo",
       "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "III Pangandaran",
-      "Shakemap": "20261229233638.mmi.jpg"
+      "Dirasakan": "IV Situbondo, III Probolinggo, III Sumenep, III Denpasar",
+      "Shakemap": "20261230130547.mmi.jpg"
     }
   }
 }
