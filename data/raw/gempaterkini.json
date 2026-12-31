@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "31 Des 2026",
+        "Jam": "09:16:57 WIB",
+        "DateTime": "2026-12-31T02:16:57+00:00",
+        "Coordinates": "-9.69,111.77",
+        "Lintang": "9.69 LS",
+        "Bujur": "111.77 BT",
+        "Magnitude": "6.8",
+        "Kedalaman": "10 km",
+        "Wilayah": "178 km Tenggara TRENGGALEK-JATIM",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
         "Tanggal": "27 Des 2026",
         "Jam": "11:03:09 WIB",
         "DateTime": "2026-12-27T04:03:09+00:00",
@@ -167,18 +179,6 @@
         "Magnitude": "5.3",
         "Kedalaman": "534 km",
         "Wilayah": "270 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT",
-        "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "09 Des 2026",
-        "Jam": "16:54:58 WIB",
-        "DateTime": "2026-12-09T09:54:58+00:00",
-        "Coordinates": "-6.09,131.56",
-        "Lintang": "6.09 LS",
-        "Bujur": "131.56 BT",
-        "Magnitude": "5.2",
-        "Kedalaman": "111 km",
-        "Wilayah": "138 km BaratDaya MALUKUTENGGARA",
         "Potensi": "Tidak berpotensi tsunami"
       }
     ]
