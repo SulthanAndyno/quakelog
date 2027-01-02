@@ -1,18 +1,18 @@
 {
   "Infogempa": {
     "gempa": {
-      "Tanggal": "07 Des 2026",
-      "Jam": "07:49:06 WIB",
-      "DateTime": "2026-12-07T00:49:06+00:00",
-      "Coordinates": "-1.05,134.64",
-      "Lintang": "1.05 LS",
-      "Bujur": "134.64 BT",
-      "Magnitude": "4.3",
-      "Kedalaman": "11 km",
-      "Wilayah": "Pusat gempa berada di laut 21 km Barat Daya PulauNumfor",
-      "Potensi": "Gempa ini dirasakan untuk diteruskan pada masyarakat",
-      "Dirasakan": "II Kab. Biak Numfor",
-      "Shakemap": "20261207074906.mmi.jpg"
+      "Tanggal": "31 Des 2026",
+      "Jam": "18:37:02 WIB",
+      "DateTime": "2026-12-31T11:37:02+00:00",
+      "Coordinates": "-1.90,138.18",
+      "Lintang": "1.90 LS",
+      "Bujur": "138.18 BT",
+      "Magnitude": "5.4",
+      "Kedalaman": "10 km",
+      "Wilayah": "47 km TimurLaut KASONAWEJA-PAPUA",
+      "Potensi": "Tidak berpotensi tsunami",
+      "Dirasakan": "",
+      "Shakemap": "20261231183947.mmi.jpg"
     }
   }
 }
